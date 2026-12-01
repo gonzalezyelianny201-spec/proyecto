@@ -1,0 +1,74 @@
+{
+  "proyecto": "AhorraMarket",
+  "descripcion": "Plataforma web para los habitantes de Manizales, Caldas, que permite comparar precios de productos entre supermercados, organizar listas de mercado y recibir recomendaciones de compra según el presupuesto disponible.",
+  "supermercados": [
+    "Mercaldas",
+    "Éxito",
+    "Olímpica"
+  ],
+  "productos": [
+    {
+      "nombre": "Arroz",
+      "marca": "Diana",
+      "presentacion": "1 kg",
+      "categoria": "Alimentos",
+      "precios": {
+        "Mercaldas": 4400,
+        "Éxito": 4690,
+        "Olímpica": 4500
+      }
+    },
+    {
+      "nombre": "Leche",
+      "marca": "Colanta",
+      "presentacion": "1 litro",
+      "categoria": "Bebidas",
+      "precios": {
+        "Mercaldas": 4200,
+        "Éxito": 4500,
+        "Olímpica": 4300
+      }
+    },
+    {
+      "nombre": "Aceite",
+      "marca": "Diana",
+      "presentacion": "900 ml",
+      "categoria": "Alimentos",
+      "precios": {
+        "Mercaldas": 9200,
+        "Éxito": 9800,
+        "Olímpica": 9500
+      }
+    },
+    {
+      "nombre": "Huevos",
+      "marca": "AA",
+      "presentacion": "12 unidades",
+      "categoria": "Alimentos",
+      "precios": {
+        "Mercaldas": 7800,
+        "Éxito": 8200,
+        "Olímpica": 8000
+      }
+    },
+    {
+      "nombre": "Jabón de baño",
+      "marca": "Protex",
+      "presentacion": "Unidad",
+      "categoria": "Aseo personal",
+      "precios": {
+        "Mercaldas": 3500,
+        "Éxito": 3800,
+        "Olímpica": 3600
+      }
+    }
+  ],
+  "reglas": [
+    "Los precios de este archivo son simulados y se utilizan únicamente para realizar pruebas.",
+    "La inteligencia artificial debe recomendar productos teniendo en cuenta el presupuesto del usuario.",
+    "La inteligencia artificial debe comparar los precios disponibles entre Mercaldas, Éxito y Olímpica.",
+    "La inteligencia artificial no debe inventar productos ni precios.",
+    "Si no existe información suficiente, debe indicarlo al usuario.",
+    "Las recomendaciones deben mostrar el valor estimado de la compra."
+  ]
+}
